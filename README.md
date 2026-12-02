@@ -2,9 +2,11 @@
 
 Crumble is a privacy-focused Manifest V3 extension for Chromium browsers. It removes a site's cookies and optional site data shortly after its last tab closes, while keeping the sites you trust signed in.
 
-It is designed as a modern, independently built successor for people who miss Cookie AutoDelete. Crumble can import Cookie AutoDelete rule lists, but it is not affiliated with that project and does not reuse its code.
+Use **Keep** rules for the sites where you want to stay signed in. You can import Cookie AutoDelete rule lists into this independently built extension.
 
 ![Crumble popup showing the cleanup state](store/screenshots/1-popup.png)
+
+For setup, go to [Install from source](#install-from-source).
 
 ## What it does
 
